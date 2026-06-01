@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هاورەیەتی ✨</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: radial-gradient(circle at top,#1a1a2e,#0f0f1a);
+    overflow:hidden;
+}
+
+/* glowing background circles */
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    filter: blur(80px);
+    z-index:0;
+}
+
+body::before{
+    background:#ff4d6d;
+    top:10%;
+    left:15%;
+}
+
+body::after{
+    background:#4dd0ff;
+    bottom:10%;
+    right:15%;
+}
+
+.card{
+    position:relative;
+    z-index:1;
+    width:350px;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+
+    background: rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+.heart{
+    font-size:45px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.4);}
+    100%{transform:scale(1);}
+}
+
+h1{
+    margin:15px 0;
+    font-size:26px;
+    color:#ffffff;
+}
+
+p{
+    font-size:15px;
+    color:#eaeaea;
+    line-height:1.6;
+    margin-bottom:10px;
+}
+
+.highlight{
+    color:#ff4d6d;
+    font-weight:bold;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 22px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:bold;
+
+    background: linear-gradient(90deg,#ff4d6d,#4dd0ff);
+    color:white;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px rgba(255,77,109,0.6);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="heart">❤️</div>
+
+    <h1> هاورەیی جوانم مام نیازی  گوڵ </h1>
+
+    <p>
+        هاورەی ڕاستەقینە ئەو کەسەیە کە لە کاتی <span class="highlight">تاریکی</span> ژیانیشدا ڕووناکی دڵت دەبێت.
+    </p>
+
+    <p>
+        هاورەیی واتە <span class="highlight">باوەڕ</span>، خۆشەویستی و پشتگیری بێ سنوور بەس ئەو قون بدێ خۆ داوای شتی گەورەم نەکردی.
+    </p>
+
+    <p>
+        “هاورەی باش وەک ڕۆشناییە لە تاریکیدا ✨”
+    </p>
+
+    <button>لە قونت بەم گیانە</button>
+
+</div>
+
+</body>
+</html>
